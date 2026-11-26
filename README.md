@@ -19,7 +19,6 @@ Automação de Testes • Qualidade Estratégica • Testes assistidos por IA
 * ✅ ISTQB Foundation Agile Tester (CTFL-AT) — 10/2025
 * ✅ AICS Software Testing Fundamentals (ASTFC) — 03/2025
 * ✅ AICS Accredited Scrum Fundamentals — 03/2025
-* 📚 ISTQB CTAL Test Automation Engineer (CTAL-TAE) — em andamento, previsão 11/2026
 
 ---
 
@@ -101,6 +100,11 @@ Sentry • New Relic • Firebase • Mixpanel
 
 * 🔹 **E2E com Playwright + TypeScript (Page Object)**
   [github.com/humbertogouveia/playwright_jornada_milhas](https://github.com/humbertogouveia/playwright_jornada_milhas)
+
+* 🔹 **E2E com Playwright + TypeScript guiado por SDD e agentes de IA (QA Lab)**
+  Projeto de estudo e portfólio com Spec-Driven Development: agentes de IA (planner, generator e healer) com Playwright MCP e Claude Code planejam, geram e corrigem testes E2E em uma loja demo local com bugs ligáveis, com pipeline no GitHub Actions.
+  [github.com/humbertogouveia/qa-lab-playwright-sdd](https://github.com/humbertogouveia/qa-lab-playwright-sdd)
+
 
 ---
 
